@@ -885,6 +885,15 @@
     font-style: italic;
     text-align: center;
   }
+  /* ── CV LINK ── */
+  .nav-links { align-items: center; }
+  .nav-links a.nav-cv {
+    color: var(--gold);
+    white-space: nowrap;
+    text-shadow: 0 0 10px rgba(232,197,106,0.7);
+  }
+  .nav-links a.nav-cv::after { background: var(--gold); box-shadow: 0 0 8px var(--gold); }
+  .nav-links a.nav-cv:hover { color: var(--orange-glow); }
 </style>
 </head>
 <body>
@@ -968,7 +977,7 @@
     <li><a href="#about">About</a></li>
     <li><a href="#contact">Contact</a></li>
     <!-- CV LINK: opens your CV file -->
-    <li><a href="Gaurav_Lad_CV.pdf" target="_blank" title="View my CV"><i class="fas fa-file-lines"></i> CV</a></li>
+    <li><a href="Gaurav_Lad_CV.pdf" target="_blank" class="nav-cv">✦ My CV</a></li>
   </ul>
 </nav>
 
@@ -1062,6 +1071,23 @@
       </div>
     </article>
 
+    <!-- GAME 6: Chaos Carrom -->
+    <article class="game-card reveal" data-link="https://lazy-wizard-studio.itch.io/chaos-carrom">
+      <div class="game-img-wrap">
+        <img src="ChaosCarrom.png" alt="Chaos Carrom" onerror="this.outerHTML='<div class=&quot;game-img-placeholder&quot;>🎮</div>'">
+        <div class="game-overlay"><span class="game-play-btn">✦ Play Now</span></div>
+      </div>
+      <div class="game-info">
+        <p class="game-genre">3D Party · PC</p>
+        <h3 class="game-title">Chaos Carrom</h3>
+        <p class="game-desc">Chaos Carrom takes the classic tabletop game you know and love and flips it into a wild, third-person party game. Instead of flicking a striker from above, you are right down on the board, physically kicking it to smash the coins into the pockets.</p>
+        <p class="game-role">Role: Game Designer</p>
+        <div class="game-tags">
+          <span class="tag">Unreal</span><span class="tag">Party</span>
+        </div>
+      </div>
+    </article>
+
     <!-- GAME 2 -->
     <article class="game-card reveal" data-link="https://lazy-wizard-studio.itch.io/facade">
       <div class="game-img-wrap">
@@ -1131,23 +1157,6 @@
       </div>
     </article>
 
-    <!-- GAME 6: edit the link, image, genre, title, description, role and tags -->
-    <article class="game-card reveal" data-link="https://lazy-wizard-studio.itch.io/chaos-carrom">
-      <div class="game-img-wrap">
-        <img src="ChaosCarrom.png" alt="Chaos Carrom" onerror="this.outerHTML='<div class=&quot;game-img-placeholder&quot;>🎮</div>'">
-        <div class="game-overlay"><span class="game-play-btn">✦ Play Now</span></div>
-      </div>
-      <div class="game-info">
-        <p class="game-genre">Genre · PC</p>
-        <h3 class="game-title">Chaos Carrom</h3>
-        <p class="game-desc">Chaos Carrom takes the classic tabletop game you know and love and flips it into a wild, third-person party game. Instead of flicking a striker from above, you are right down on the board, physically kicking it to smash the coins into the pockets.</p>
-        <p class="game-role">Role: Game Designer</p>
-        <div class="game-tags">
-          <span class="tag">Unreal</span><span class="Party">C#</span>
-        </div>
-      </div>
-    </article>
-
   </div>
 </section>
 
@@ -1192,8 +1201,6 @@
         <a href="https://lazy-wizard-studio.itch.io/" target="_blank" class="social-icon"><i class="fab fa-itch-io"></i></a>
         <a href="https://www.linkedin.com/in/gaurav-lad-68bb9b360?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="social-icon"><i class="fab fa-linkedin"></i></a>
         <a href="https://github.com/Wizard1524" target="_blank" class="social-icon"><i class="fab fa-github"></i></a>
-        <!-- CV ICON: opens your CV file -->
-        <a href="Gaurav_Lad_CV.pdf" target="_blank" class="social-icon" title="View my CV" aria-label="View my CV"><i class="fas fa-file-lines"></i></a>
       </div>
     </div>
   </div>
