@@ -619,7 +619,7 @@
   }
 
   @media (max-width: 768px) {
-    nav { padding: 1rem 1.5rem; }
+    nav { padding: 1rem 1.5rem; flex-wrap: wrap; gap: 0.6rem; }
     .nav-links { gap: 1.2rem; }
     section { padding: 4rem 1.5rem; }
     .about-inner { grid-template-columns: 1fr; gap: 2.5rem; }
@@ -967,6 +967,8 @@
     <li><a href="#games">Games</a></li>
     <li><a href="#about">About</a></li>
     <li><a href="#contact">Contact</a></li>
+    <!-- CV LINK: change CV.html to your CV page -->
+    <li><a href="CV.html" target="_blank" title="View my CV"><i class="fas fa-file-lines"></i> CV</a></li>
   </ul>
 </nav>
 
@@ -1043,6 +1045,7 @@
   <h2 class="section-title reveal">Featured Games</h2>
   <div class="games-grid">
 
+    
     <!-- GAME 1 -->
     <article class="game-card reveal" data-link="https://lazy-wizard-studio.itch.io/are-you-stupid">
       <div class="game-img-wrap">
@@ -1061,6 +1064,23 @@
     </article>
 
     <!-- GAME 2 -->
+    <article class="game-card reveal" data-link="https://lazy-wizard-studio.itch.io/chaos-carrom">
+      <div class="game-img-wrap">
+        <img src="ChaosCarrom.png" alt="chaos-carrom" onerror="this.outerHTML='<div class=&quot;game-img-placeholder&quot;>🎮</div>'">
+        <div class="game-overlay"><span class="game-play-btn">✦ Play Now</span></div>
+      </div>
+      <div class="game-info">
+        <p class="game-genre">Genre · PC</p>
+        <h3 class="game-title">Chaos Carrom</h3>
+        <p class="game-desc">Chaos Carrom takes the classic tabletop game you know and love and flips it into a wild, third-person party game. Instead of flicking a striker from above, you are right down on the board, physically kicking it to smash the coins into the pockets.</p>
+        <p class="game-role">Role: Designer</p>
+        <div class="game-tags">
+          <span class="tag">Unreal</span><span class="tag">Party</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- GAME 3 -->
     <article class="game-card reveal" data-link="https://lazy-wizard-studio.itch.io/facade">
       <div class="game-img-wrap">
         <img src="Facade.png" alt="Facade">
@@ -1077,7 +1097,7 @@
       </div>
     </article>
 
-    <!-- GAME 3 -->
+    <!-- GAME 4 -->
     <article class="game-card reveal" data-link="https://lazy-wizard-studio.itch.io/bubble-runner">
       <div class="game-img-wrap">
         <img src="BubbleRunner.png" alt="Bubble Runner">
@@ -1094,7 +1114,7 @@
       </div>
     </article>
 
-    <!-- GAME 4 -->
+    <!-- GAME 5 -->
     <article class="game-card reveal" data-link="https://lazy-wizard-studio.itch.io/football-clicker">
       <div class="game-img-wrap">
         <img src="FootballClicker.png" alt="Football Clicker">
@@ -1112,7 +1132,7 @@
     </article>
 
 
-      <!-- GAME 5 -->
+      <!-- GAME 6 -->
     <article class="game-card reveal" data-link="https://lazy-wizard-studio.itch.io/asteroid-shooter">
       <div class="game-img-wrap">
         <img src="AsteroidShooter.png" alt="Asteroid Shooter">
@@ -1128,6 +1148,8 @@
         </div>
       </div>
     </article>
+
+    
 
   </div>
 </section>
@@ -1173,6 +1195,8 @@
         <a href="https://lazy-wizard-studio.itch.io/" target="_blank" class="social-icon"><i class="fab fa-itch-io"></i></a>
         <a href="https://www.linkedin.com/in/gaurav-lad-68bb9b360?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="social-icon"><i class="fab fa-linkedin"></i></a>
         <a href="https://github.com/Wizard1524" target="_blank" class="social-icon"><i class="fab fa-github"></i></a>
+        <!-- CV ICON: change CV.html to your CV page -->
+        <a href="CV.html" target="_blank" class="social-icon" title="View my CV" aria-label="View my CV"><i class="fas fa-file-lines"></i></a>
       </div>
     </div>
   </div>
