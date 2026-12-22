@@ -894,6 +894,23 @@
   }
   .nav-links a.nav-cv::after { background: var(--gold); box-shadow: 0 0 8px var(--gold); }
   .nav-links a.nav-cv:hover { color: var(--orange-glow); }
+
+  .hero-subtitle { font-size: clamp(1.05rem,2.4vw,1.6rem); color: var(--orange-glow); font-weight:600; }
+  html { overflow-x:hidden; } .hero { overflow:hidden; }
+  .group-title { font-family:'Cinzel',serif; color:var(--gold); text-align:center; margin:2.5rem 0 1rem; font-size:1rem; }
+  .game-link { display:inline-block; margin-top:1rem; color:var(--orange-glow); }
+  #ad-gbox { max-width:96vw; }
+  #ad-ov { overflow-y:auto; justify-content:safe center; }
+  @media (max-width:768px) {
+    nav { justify-content:center; } .nav-links { flex-wrap:wrap; justify-content:center; gap:0.5rem 1rem; }
+    .games-grid { grid-template-columns:1fr; } .hero { padding-top:9rem; }
+  }
+  @media (hover:none) { .cursor,.cursor-trail,.magic-particle { display:none; } body,.game-card { cursor:auto; } }
+  @media (prefers-reduced-motion:reduce) { .magic-particle,.particle,.rune { display:none; } }
+  .skills-primary { grid-template-columns:repeat(3,1fr); }
+  .stat-row { flex-wrap:wrap; justify-content:center; gap:1.5rem 2.5rem; }
+  @media (max-width:768px) { .skills-primary { grid-template-columns:repeat(2,1fr); } }
+  @media (max-width:480px) { .skills-primary { grid-template-columns:1fr; } }
 </style>
 </head>
 <body>
@@ -975,6 +992,7 @@
     <li><a href="#skills">Skills</a></li>
     <li><a href="#games">Games</a></li>
     <li><a href="#about">About</a></li>
+    <li><a href="#education">Education</a></li>
     <li><a href="#contact">Contact</a></li>
     <!-- CV LINK: opens your CV file -->
     <li><a href="Gaurav_Lad_CV.pdf" target="_blank" class="nav-cv">✦ My CV</a></li>
@@ -987,15 +1005,10 @@
   <div class="hero-ring"></div>
   <p class="hero-eyebrow">✦ &nbsp; Code Apprentice &nbsp; ✦</p>
   <h1 class="hero-title">Gaurav Rajendra Lad</h1>
-  <p class="hero-subtitle">Unity (C#) &nbsp;·&nbsp; Game Developer &nbsp;·&nbsp; Unreal (C++)</p>
+  <h2 class="hero-subtitle">Unity Game Developer | C# Programmer</h2>
   <div class="hero-divider"></div>
   <div class="hero-bio-wrap">
-    <p class="hero-bio">
-      I am a game developer experienced with Unity (C#) and Unreal Engine (C++),
-      focused on building <em>gameplay systems</em> and interactive experiences.
-      I enjoy designing <em>game mechanics</em>, solving <em>technical challenges</em>,
-      and creating engaging player-driven gameplay.
-    </p>
+    <p class="hero-bio">I’m an aspiring game developer building engaging gameplay with <em>Unity</em> and <em>C#</em>. My game projects have given me hands-on work with gameplay mechanics, interactive systems, player controls and game logic. I also have introductory experience with Unreal Engine Blueprints, and I enjoy learning new tools to improve my games.</p>
   </div>
   <a href="#games" class="hero-cta">✦ &nbsp; View My Games</a>
 </div>
@@ -1004,48 +1017,28 @@
 <section id="skills" style="background: linear-gradient(to bottom, transparent, rgba(26,58,107,0.08), transparent);">
   <p class="section-label reveal">Skills & Tools</p>
   <h2 class="section-title reveal">Developer Arsenal</h2>
-  <div class="skills-grid">
-    <div class="skill-card reveal">
-      <span class="skill-icon">⚙️</span>
-      <p class="skill-name">Unity</p>
-      <p class="skill-desc">Gameplay mechanics & systems development</p>
-    </div>
-    <div class="skill-card reveal">
-      <span class="skill-icon">🧪</span>
-      <p class="skill-name">Unreal Engine</p>
-      <p class="skill-desc">Gameplay systems & engine development using C++</p>
-    </div>
-    <div class="skill-card reveal">
-      <span class="skill-icon">💻</span>
-      <p class="skill-name">C#</p>
-      <p class="skill-desc">Game scripting and logic implementation</p>
-    </div>
-    <div class="skill-card reveal">
-      <span class="skill-icon">🧬</span>
-      <p class="skill-name">C++</p>
-      <p class="skill-desc">Core programming and Unreal Engine development</p>
-    </div>
-    <div class="skill-card reveal">
-      <span class="skill-icon">🧠</span>
-      <p class="skill-name">Gameplay Systems</p>
-      <p class="skill-desc">Player controls, UI interaction, game logic</p>
-    </div>
-    <div class="skill-card reveal">
-      <span class="skill-icon">🎨</span>
-      <p class="skill-name">SFX,VFX & UI</p>
-      <p class="skill-desc">Basic particle systems and UI design</p>
-    </div>
-    <div class="skill-card reveal">
-      <span class="skill-icon">🔧</span>
-      <p class="skill-name">Tools</p>
-      <p class="skill-desc">Git, Unity Editor, basic Figma</p>
-    </div>
-    <div class="skill-card reveal">
-      <span class="skill-icon">🚀</span>
-      <p class="skill-name">Build & Deployment</p>
-      <p class="skill-desc">PC and WebGL builds using Unity</p>
-    </div>
-  </div>
+  <h3 class="group-title reveal">Primary Skills</h3>
+<div class="skills-grid skills-primary">
+<div class="skill-card reveal"><span class="skill-icon">⚙️</span><p class="skill-name">Unity</p><p class="skill-desc">My main game engine</p></div>
+<div class="skill-card reveal"><span class="skill-icon">💻</span><p class="skill-name">C#</p><p class="skill-desc">Gameplay scripting</p></div>
+<div class="skill-card reveal"><span class="skill-icon">🧠</span><p class="skill-name">Gameplay Programming</p><p class="skill-desc">Interactive game systems</p></div>
+<div class="skill-card reveal"><span class="skill-icon">🎲</span><p class="skill-name">Game Mechanics &amp; Logic</p><p class="skill-desc">Rules, scoring and interactions</p></div>
+<div class="skill-card reveal"><span class="skill-icon">🕹️</span><p class="skill-name">Player Controls</p><p class="skill-desc">Input and player interaction</p></div>
+<div class="skill-card reveal"><span class="skill-icon">🖼️</span><p class="skill-name">UI Implementation</p><p class="skill-desc">Menus and in-game interface</p></div>
+</div>
+<h3 class="group-title reveal">Additional Skills</h3>
+<div class="skills-grid">
+<div class="skill-card reveal"><span class="skill-icon">🧪</span><p class="skill-name">Unreal Engine</p><p class="skill-desc">Introductory experience</p></div>
+<div class="skill-card reveal"><span class="skill-icon">🔷</span><p class="skill-name">Blueprints</p><p class="skill-desc">Basic visual scripting</p></div>
+<div class="skill-card reveal"><span class="skill-icon">✨</span><p class="skill-name">Particle Effects</p><p class="skill-desc">Basic</p></div>
+</div>
+<h3 class="group-title reveal">Tools &amp; Other</h3>
+<div class="skills-grid">
+<div class="skill-card reveal"><span class="skill-icon">🔧</span><p class="skill-name">Git</p><p class="skill-desc">Version control</p></div>
+<div class="skill-card reveal"><span class="skill-icon">🧰</span><p class="skill-name">Unity Editor</p><p class="skill-desc">Scene and project work</p></div>
+<div class="skill-card reveal"><span class="skill-icon">🎨</span><p class="skill-name">Figma</p><p class="skill-desc">Basic</p></div>
+<div class="skill-card reveal"><span class="skill-icon">🚀</span><p class="skill-name">Builds</p><p class="skill-desc">PC and WebGL with Unity</p></div>
+</div>
 </section>
 
 <!-- GAMES -->
@@ -1053,121 +1046,118 @@
   <p class="section-label reveal">Spellbook of Projects</p>
   <h2 class="section-title reveal">Featured Games</h2>
   <div class="games-grid">
-
-    <!-- GAME 1 -->
-    <article class="game-card reveal" data-link="https://lazy-wizard-studio.itch.io/are-you-stupid">
-      <div class="game-img-wrap">
-        <img src="AreYouStupid.png" alt="Are You Stupid!!!">
-        <div class="game-overlay"><span class="game-play-btn">✦ Play Now</span></div>
-      </div>
-      <div class="game-info">
-        <p class="game-genre">2D Puzzle · PC</p>
-        <h3 class="game-title">Are You Stupid?</h3>
-        <p class="game-desc">A 2D brain teaser with tricky puzzles and unexpected solutions. Built level interactions and logic-based mechanics.</p>
-        <p class="game-role">Role: Solo Developer</p>
-        <div class="game-tags">
-          <span class="tag">Unity</span><span class="tag">C#</span><span class="tag">Puzzle Logic</span>
-        </div>
-      </div>
-    </article>
-
-    <!-- GAME 6: Chaos Carrom -->
-    <article class="game-card reveal" data-link="https://lazy-wizard-studio.itch.io/chaos-carrom">
-      <div class="game-img-wrap">
-        <img src="ChaosCarrom.png" alt="Chaos Carrom" onerror="this.outerHTML='<div class=&quot;game-img-placeholder&quot;>🎮</div>'">
-        <div class="game-overlay"><span class="game-play-btn">✦ Play Now</span></div>
-      </div>
-      <div class="game-info">
-        <p class="game-genre">3D Party · PC</p>
-        <h3 class="game-title">Chaos Carrom</h3>
-        <p class="game-desc">Chaos Carrom takes the classic tabletop game you know and love and flips it into a wild, third-person party game. Instead of flicking a striker from above, you are right down on the board, physically kicking it to smash the coins into the pockets.</p>
-        <p class="game-role">Role: Game Designer</p>
-        <div class="game-tags">
-          <span class="tag">Unreal</span><span class="tag">Party</span>
-        </div>
-      </div>
-    </article>
-
-    <!-- GAME 2 -->
     <article class="game-card reveal" data-link="https://lazy-wizard-studio.itch.io/facade">
       <div class="game-img-wrap">
-        <img src="Facade.png" alt="Facade">
+        <img loading="lazy" src="Facade.png" alt="Facade">
         <div class="game-overlay"><span class="game-play-btn">✦ Play Now</span></div>
       </div>
       <div class="game-info">
         <p class="game-genre">2D Platformer · PC</p>
         <h3 class="game-title">Facade</h3>
-        <p class="game-desc">A 2D retro platformer featuring invisible enemies that can only be revealed using a special mask. Designed core mechanics around visibility and combat interaction.</p>
-        <p class="game-role">Role: Game Designer & Developer</p>
+        <p class="game-desc">A retro platformer where invisible enemies are revealed by a special mask. I designed and developed it, including the core visibility and combat interaction.</p>
+        <p class="game-role">Role: Game Designer &amp; Developer</p>
         <div class="game-tags">
           <span class="tag">Unity</span><span class="tag">C#</span><span class="tag">Platformer</span><span class="tag">Combat</span><span class="tag">Game Mechanics</span>
         </div>
+      <a class="game-link" href="https://lazy-wizard-studio.itch.io/facade" target="_blank" rel="noopener">View Facade on itch.io</a>
       </div>
     </article>
 
-    <!-- GAME 3 -->
     <article class="game-card reveal" data-link="https://lazy-wizard-studio.itch.io/bubble-runner">
       <div class="game-img-wrap">
-        <img src="BubbleRunner.png" alt="Bubble Runner">
+        <img loading="lazy" src="BubbleRunner.png" alt="Bubble Runner">
         <div class="game-overlay"><span class="game-play-btn">✦ Play Now</span></div>
       </div>
       <div class="game-info">
         <p class="game-genre">2D Endless Runner · PC</p>
         <h3 class="game-title">Bubble Runner</h3>
-        <p class="game-desc">Guide your bubble through challenging spinning fans, avoid agile birds, and collect a variety of power-ups as you race through this fast-paced 2D endless runner designed to test your reflexes and timing.</p>
+        <p class="game-desc">An endless runner about reflexes and timing: steer a bubble past spinning fans and birds while collecting power-ups. Built solo in Unity with C#.</p>
         <p class="game-role">Role: Solo Developer</p>
         <div class="game-tags">
           <span class="tag">Unity</span><span class="tag">C#</span><span class="tag">Runner</span><span class="tag">Casual</span><span class="tag">Arcade</span>
         </div>
+      <a class="game-link" href="https://lazy-wizard-studio.itch.io/bubble-runner" target="_blank" rel="noopener">View Bubble Runner on itch.io</a>
       </div>
     </article>
 
-    <!-- GAME 4 -->
+    <article class="game-card reveal" data-link="https://lazy-wizard-studio.itch.io/are-you-stupid">
+      <div class="game-img-wrap">
+        <img loading="lazy" src="AreYouStupid.png" alt="Are You Stupid!!!">
+        <div class="game-overlay"><span class="game-play-btn">✦ Play Now</span></div>
+      </div>
+      <div class="game-info">
+        <p class="game-genre">2D Puzzle · PC</p>
+        <h3 class="game-title">Are You Stupid?</h3>
+        <p class="game-desc">A brain teaser with tricky puzzles and unexpected solutions. I built the level interactions and puzzle logic.</p>
+        <p class="game-role">Role: Solo Developer</p>
+        <div class="game-tags">
+          <span class="tag">Unity</span><span class="tag">C#</span><span class="tag">Puzzle Logic</span>
+        </div>
+      <a class="game-link" href="https://lazy-wizard-studio.itch.io/are-you-stupid" target="_blank" rel="noopener">View Are You Stupid? on itch.io</a>
+      </div>
+    </article>
+
     <article class="game-card reveal" data-link="https://lazy-wizard-studio.itch.io/football-clicker">
       <div class="game-img-wrap">
-        <img src="FootballClicker.png" alt="Football Clicker">
+        <img loading="lazy" src="FootballClicker.png" alt="Football Clicker">
         <div class="game-overlay"><span class="game-play-btn">✦ Play Now</span></div>
       </div>
       <div class="game-info">
         <p class="game-genre">2D Clicker · PC</p>
         <h3 class="game-title">Football Clicker</h3>
-        <p class="game-desc">Football Clicker is an addictive incremental game with a strategic twist. Don't just click—manage. Produce footballs with every tap, then master the market by controlling your Supply and Demand.</p>
+        <p class="game-desc">An incremental game where clicks produce footballs and you manage supply and demand to sell them. Built solo in Unity with C#.</p>
         <p class="game-role">Role: Solo Developer</p>
         <div class="game-tags">
           <span class="tag">Unity</span><span class="tag">C#</span><span class="tag">Clicker</span>
         </div>
+      <a class="game-link" href="https://lazy-wizard-studio.itch.io/football-clicker" target="_blank" rel="noopener">View Football Clicker on itch.io</a>
       </div>
     </article>
 
-
-      <!-- GAME 5 -->
     <article class="game-card reveal" data-link="https://lazy-wizard-studio.itch.io/asteroid-shooter">
       <div class="game-img-wrap">
-        <img src="AsteroidShooter.png" alt="Asteroid Shooter">
+        <img loading="lazy" src="AsteroidShooter.png" alt="Asteroid Shooter">
         <div class="game-overlay"><span class="game-play-btn">✦ Play Now</span></div>
       </div>
       <div class="game-info">
         <p class="game-genre">2D Shooter · PC</p>
         <h3 class="game-title">Asteroid Shooter</h3>
-        <p class="game-desc">Take control of your ship, destroy incoming asteroids, and survive as long as possible. The more asteroids you shoot, the higher your score climbs. But be careful — one wrong move and it's game over!</p>
+        <p class="game-desc">Pilot a ship, shoot incoming asteroids and survive for a high score. Built solo in Unity with C#.</p>
         <p class="game-role">Role: Solo Developer</p>
         <div class="game-tags">
           <span class="tag">Unity</span><span class="tag">C#</span><span class="tag">Shooter</span>
         </div>
+      <a class="game-link" href="https://lazy-wizard-studio.itch.io/asteroid-shooter" target="_blank" rel="noopener">View Asteroid Shooter on itch.io</a>
       </div>
     </article>
 
+    <article class="game-card reveal" data-link="https://lazy-wizard-studio.itch.io/chaos-carrom">
+      <div class="game-img-wrap">
+        <img loading="lazy" src="ChaosCarrom.png" alt="Chaos Carrom" onerror="this.outerHTML='<div class=&quot;game-img-placeholder&quot;>🎮</div>'">
+        <div class="game-overlay"><span class="game-play-btn">✦ Play Now</span></div>
+      </div>
+      <div class="game-info">
+        <p class="game-genre">3D Party · PC</p>
+        <h3 class="game-title">Chaos Carrom</h3>
+        <p class="game-desc">A third-person party take on carrom for up to four players: kick the striker on the board and use random power-ups to sabotage rivals. My role was game design.</p>
+        <p class="game-role">Role: Game Designer</p>
+        <div class="game-tags">
+          <span class="tag">Unreal Engine</span><span class="tag">Party</span>
+        </div>
+      <a class="game-link" href="https://lazy-wizard-studio.itch.io/chaos-carrom" target="_blank" rel="noopener">View Chaos Carrom on itch.io</a>
+      </div>
+    </article>
   </div>
 </section>
 
 <!-- ABOUT SECTION -->
 <section id="about">
   <p class="section-label reveal">The Developer</p>
-  <h2 class="section-title reveal">Wizard</h2>
+  <h2 class="section-title reveal">About the Wizard</h2>
   <div class="about-inner">
     <div class="about-portrait reveal">
       <div class="portrait-frame">
-        <img src="ME.jpg" alt="Your Name" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;">
+        <img src="ME.jpg" alt="Gaurav Rajendra Lad" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;">
         <div class="portrait-corner tl"></div>
         <div class="portrait-corner tr"></div>
         <div class="portrait-corner bl"></div>
@@ -1176,43 +1166,42 @@
     </div>
     <div class="about-text reveal">
       <h3>Greetings, Traveller</h3>
-      <p>I am a gameplay-focused developer working with Unity (C#) and Unreal Engine (C++). I enjoy designing and implementing core game systems such as player mechanics, UI interactions, and game logic.</p>
-      <p>Over the past few months, I've built multiple small-scale games, participated in game jams, and explored systems like procedural generation and gameplay architecture.</p>
+      <p>I’m pursuing a career as a Unity game developer. I’ve been studying for an Advanced Diploma in Game Programming at Backstage Pass Institute of Gaming and learning by making games, from puzzles and platformers to runners and clickers. I’ve also taken part in game jams, attended the India Game Developer Conference (IGDC) and explored procedural generation and gameplay architecture.</p>
+      <p>What I enjoy most is gameplay programming: working out how a mechanic should behave, then solving problems until it does. I also know the basics of Unreal Engine Blueprints, and I’m keen to keep learning in a junior role.</p>
       <div class="stat-row">
-        <div class="stat">
-          <span class="stat-num">2</span>
-          <span class="stat-label">Jam Participation</span>
-        </div>
-        <div class="stat">
-          <span class="stat-num">50+</span>
-          <span class="stat-label">Bugs Squashed</span>
-        </div>
-        <div class="stat">
-          <span class="stat-num">3</span>
-          <span class="stat-label">Teams Worked-in</span>
-        </div>
-       <div class="stat">
-  <span class="stat-num">5+</span>
-  <span class="stat-label">Games Shipped</span>
-</div>
+        <div class="stat"><span class="stat-num">2</span><span class="stat-label">Game Jams</span></div>
+        <div class="stat"><span class="stat-num">50+</span><span class="stat-label">Bugs Squashed</span></div>
+        <div class="stat"><span class="stat-num">3</span><span class="stat-label">Teams Worked With</span></div>
+        <div class="stat"><span class="stat-num">5+</span><span class="stat-label">Games Shipped</span></div>
+        <div class="stat"><span class="stat-num">2</span><span class="stat-label">IGDC Visits</span></div>
       </div>
       <div class="social-links">
         <a href="https://www.instagram.com/lazy_wizard_studio?igsh=MTNxc3c0ZHZpbHhhaQ==" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
         <a href="https://lazy-wizard-studio.itch.io/" target="_blank" class="social-icon"><i class="fab fa-itch-io"></i></a>
         <a href="https://www.linkedin.com/in/gaurav-lad-68bb9b360?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="social-icon"><i class="fab fa-linkedin"></i></a>
-        <a href="https://github.com/Wizard1524" target="_blank" class="social-icon"><i class="fab fa-github"></i></a>
+        <a href="https://github.com/LazyWizard33" target="_blank" class="social-icon"><i class="fab fa-github"></i></a>
       </div>
     </div>
   </div>
 </section>
 
 
+<!-- EDUCATION -->
+<section id="education">
+  <p class="section-label reveal">Training Grounds</p>
+  <h2 class="section-title reveal">Education</h2>
+  <div class="skills-grid">
+    <div class="skill-card reveal"><span class="skill-icon">🎮</span><p class="skill-name">Advanced Diploma in Game Programming</p><p class="skill-desc">Backstage Pass Institute of Gaming · Aug 2025 – 2026</p></div>
+    <div class="skill-card reveal"><span class="skill-icon">🎓</span><p class="skill-name">Bachelor of Commerce (B.Com)</p><p class="skill-desc">Achara College of Management Studies, University of Mumbai · 2023 · CGPI 9.08</p></div>
+  </div>
+</section>
+
 <!-- CONTACT SECTION -->
 <section id="contact">
   <p class="section-label reveal">Open a Portal</p>
   <h2 class="section-title reveal">Contact Me</h2>
   <div class="contact-inner reveal">
-    <p>A developer open to <em>studio roles</em>, <em>indie collaborations</em>, and <em>freelance projects</em>. If you have an idea worth building — let's talk.</p>
+    <p>A developer open to <em>junior Unity developer roles</em>, <em>indie collaborations</em>, and <em>freelance projects</em>. If you have an idea worth building — let's talk.</p>
     <div class="contact-cards">
 
       <a href="mailto:grlad265@gmail.com" class="contact-card">
@@ -1227,10 +1216,10 @@
         <div class="contact-card-sub">Gaurav-lad</div>
       </a>
 
-      <a href="https://github.com/Wizard1524" target="_blank" class="contact-card">
+      <a href="https://github.com/LazyWizard33" target="_blank" class="contact-card">
         <div class="contact-card-icon">💻</div>
         <div class="contact-card-label">GitHub</div>
-        <div class="contact-card-sub">Wizard1524</div>
+        <div class="contact-card-sub">LazyWizard33</div>
       </a>
 
       <a href="https://lazy-wizard-studio.itch.io/" target="_blank" class="contact-card">
@@ -1245,11 +1234,11 @@
         <div class="contact-card-sub">@lazy_wizard_studio</div>
       </a>
 
-      <a href="https://discord.com/users/wizard_1524" target="_blank" class="contact-card">
+      <div class="contact-card">
         <div class="contact-card-icon">💬</div>
         <div class="contact-card-label">Discord</div>
-        <div class="contact-card-sub">wizard_1524</div>
-      </a>
+        <div class="contact-card-sub">wizard__33</div>
+      </div>
 
     </div>
   </div>
@@ -1257,7 +1246,7 @@
 
 <!-- FOOTER -->
 <footer>
-  <p>Crafted with focus <span>Gaurav Rajendra Lad</span> &nbsp;·&nbsp; All spells reserved &nbsp;·&nbsp; <span>March 2026</span></p>
+  <p>Crafted with focus <span>Gaurav Rajendra Lad</span> &nbsp;·&nbsp; The Arcane Studio &nbsp;·&nbsp; <span>December 2026</span></p>
 </footer>
 
 <!-- ── ARCANE DUEL EASTER EGG ── -->
@@ -1381,7 +1370,7 @@ document.addEventListener('click', e => {
 
 /* ── GAME CARD CLICK ── */
 document.querySelectorAll('.game-card').forEach(card => {
-  card.addEventListener('click', () => { const link=card.getAttribute('data-link'); if(link&&link!=='#') window.open(link,'_blank'); });
+  card.addEventListener('click', e => { if(e.target.closest('a')) return; const link=card.getAttribute('data-link'); if(link&&link!=='#') window.open(link,'_blank'); });
 });
 
 /* ── SCROLL REVEAL ── */
